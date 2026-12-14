@@ -3,13 +3,13 @@
     <channel>
         <title>UITester</title>
         <item>
-            <title>0.50.1</title>
-            <pubDate>Thu, 10 Dec 2026 20:25:48 +0100</pubDate>
+            <title>0.51.0</title>
+            <pubDate>Mon, 14 Dec 2026 16:51:56 +0100</pubDate>
             <link>https://github.com/ivan-mihalic/ui-tester-releases</link>
-            <sparkle:version>2132</sparkle:version>
-            <sparkle:shortVersionString>0.50.1</sparkle:shortVersionString>
+            <sparkle:version>2149</sparkle:version>
+            <sparkle:shortVersionString>0.51.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ivan-mihalic/ui-tester-releases/releases/download/v0.50.1/UITester-0.50.1.zip" length="48353813" type="application/octet-stream" sparkle:edSignature="jfIv5nZMzuGwF0oX3JzmOq+SMFskfCIpwi+Ie9Y9hz1kv8BdvIRCuelUcBfvS6LQCW6YyB+z2D2Owkylaq81CQ=="/>
+            <enclosure url="https://github.com/ivan-mihalic/ui-tester-releases/releases/download/v0.51.0/UITester-0.51.0.zip" length="48443749" type="application/octet-stream" sparkle:edSignature="d5SmdPsEzUDc+QKAQ9hqGzL1s5m2XlvMJqTvmGVkIJp38FUTEN815tdT9INkDGiwneRPWznENvCxh3vFZHPHDQ=="/>
         </item>
     </channel>
 </rss>
